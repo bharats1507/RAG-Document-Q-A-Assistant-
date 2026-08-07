@@ -1,4 +1,4 @@
-# DocuMind — Document-Based Question Answering Assistant
+# DocuMind — Document-Based Question Answering Assistant-
 
 I built DocuMind to solve a simple problem: I wanted to upload a document and
 actually ask it questions, instead of scrolling through pages looking for one
