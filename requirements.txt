@@ -1,0 +1,10 @@
+streamlit>=1.37
+pypdf>=4.2
+numpy>=1.26
+scikit-learn>=1.4
+groq>=0.11
+
+# Dense embeddings (recommended). If this fails to install/download on your
+# machine, the app automatically falls back to TF-IDF embeddings — no code
+# changes needed.
+sentence-transformers>=3.0

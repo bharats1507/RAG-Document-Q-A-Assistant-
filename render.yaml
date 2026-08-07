@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: documind-qa-assistant
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true --server.enableCORS false --server.enableXsrfProtection false
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      # Set this in the Render dashboard (Environment tab) rather than
+      # committing a real key to the repo.
+      - key: GROQ_API_KEY
+        sync: false
