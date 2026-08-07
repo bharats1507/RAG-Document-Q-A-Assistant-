@@ -1,0 +1,32 @@
+Remote Work Policy - Acme Corp
+
+Effective Date: January 1, 2026
+
+Eligibility
+All full-time employees who have completed at least 90 days of continuous
+employment are eligible to apply for remote work arrangements. Part-time
+employees and contractors are not eligible under this policy.
+
+Application Process
+Employees must submit a Remote Work Request Form to their direct manager
+at least two weeks before the desired start date. The manager and HR must
+both approve the request before it takes effect.
+
+Equipment
+Acme Corp will provide a laptop and monitor for approved remote employees.
+Employees are responsible for maintaining a reliable internet connection
+of at least 25 Mbps download speed.
+
+Working Hours
+Remote employees are expected to be available during core hours of
+10:00 AM to 3:00 PM in their local time zone, and must attend all
+scheduled team meetings via video call.
+
+Performance Review
+Remote work arrangements are reviewed every six months. Acme Corp
+reserves the right to revoke remote work privileges if performance
+standards are not met.
+
+Termination of Remote Arrangement
+Either the employee or the manager may request to end the remote work
+arrangement with 30 days' written notice.
