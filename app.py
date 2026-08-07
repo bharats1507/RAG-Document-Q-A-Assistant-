@@ -219,13 +219,24 @@ with st.sidebar:
 
     api_key, model_choice, provider_key = None, DEFAULT_GROQ_MODEL, "extractive"
     if use_llm:
-        api_key = st.text_input(
+        env_key = os.environ.get("GROQ_API_KEY", "")
+        typed_key = st.text_input(
             "Groq API key",
             type="password",
-            value=os.environ.get("GROQ_API_KEY", ""),
+            value="",
+            placeholder=(
+                "Server key configured — leave blank to use it"
+                if env_key
+                else "Paste your Groq API key"
+            ),
             help="Get a free key at console.groq.com. Not stored anywhere — "
-            "kept only in this session's memory.",
+            "kept only in this session's memory. Leave blank to use the "
+            "key configured on the server, if one is set.",
         )
+        # A key typed here always overrides the server's key. The field
+        # itself is never pre-filled, so the server's key is never
+        # displayed or exposed to visitors.
+        api_key = typed_key.strip() or env_key or None
         model_choice = st.selectbox(
             "Groq model",
             options=[
