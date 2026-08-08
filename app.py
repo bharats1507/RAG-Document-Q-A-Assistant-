@@ -36,10 +36,9 @@ st.markdown(
 
     html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
 
-    #MainMenu, footer { visibility: hidden; }
+    #MainMenu, footer, [data-testid="stMainMenu"], [data-testid="stAppDeployButton"] { visibility: hidden; }
     [data-testid="stHeader"] { background: transparent; }
-    [data-testid="stToolbar"] { visibility: hidden; }
-    [data-testid="collapsedControl"] { visibility: visible !important; display: flex !important; }
+    [data-testid="stExpandSidebarButton"] { visibility: visible !important; display: flex !important; }
 
     .block-container { padding-top: 1.5rem; max-width: 1150px; }
 
