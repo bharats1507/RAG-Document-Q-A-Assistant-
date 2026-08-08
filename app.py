@@ -36,7 +36,10 @@ st.markdown(
 
     html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
 
-    #MainMenu, footer, header { visibility: hidden; }
+    #MainMenu, footer { visibility: hidden; }
+    [data-testid="stHeader"] { background: transparent; }
+    [data-testid="stToolbar"] { visibility: hidden; }
+    [data-testid="collapsedControl"] { visibility: visible !important; display: flex !important; }
 
     .block-container { padding-top: 1.5rem; max-width: 1150px; }
 
